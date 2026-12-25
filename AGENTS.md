@@ -23,7 +23,7 @@ Heartbeat monitor for scheduled jobs on Catalyst by Zoho. Two Node functions, th
 - An insert into a unique column is the claim. A conditional UPDATE is not a lock.
 - The SDK can send a write twice after a connection error, so `DUPLICATE_VALUE` can mean our own row. Read `run_owner` or `ping_hash`.
 - SDK calls have no timeout. API errors are plain objects, and some errors hold request headers with tokens: log only status, code and message.
-- ZCQL returns rows as `{ TableName: {...} }`, numbers as strings, and at most 300 rows. ROWID is too large for a JavaScript number.
+- ZCQL returns rows as `{ TableName: {...} }`, numbers as strings, and at most 300 rows by default. ROWID is too large for a JavaScript number.
 - `=` in ZCQL ignores upper and lower case. A unique column does not. Tokens are lower case hex and are looked up by hash.
 - `Mail` is the class name in `@zcatalyst/mail`.
 - In `catalyst.json` the key for the functions folder is `source`.
@@ -39,3 +39,7 @@ Heartbeat monitor for scheduled jobs on Catalyst by Zoho. Two Node functions, th
 - Do not make the lease shorter than 15 minutes, the time a job function can run.
 - Do not put job names into ZCQL. They are sent as JSON rows. Numbers go through `int()`, hashes through `hash()`.
 - Do not commit the `catalyst-config.json` files.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).

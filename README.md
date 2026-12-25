@@ -238,6 +238,10 @@ All times on the page and in emails are UTC.
 - You need real cron expressions, or a rule like "only on workdays".
 - You want to know why a job failed. This only knows that no call came.
 
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
+
 ## Related examples
 
 - [catalyst-feed-digest](https://github.com/srinathpasupathi/catalyst-feed-digest): read RSS and Atom feeds and make one digest a day
