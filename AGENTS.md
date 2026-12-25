@@ -36,7 +36,7 @@ Heartbeat monitor for scheduled jobs on Catalyst by Zoho. Two Node functions, th
 - `outage_key` is job id plus the time that the silence is counted from. Do not use the current time in it: every check would send an alert.
 - Do not mark an email as sent before sending it.
 - Do not set `finished_at` after a run with errors. The status page uses it to warn.
-- Do not make the lease shorter than 15 minutes, the time a job function can run.
+- Do not make the lease shorter than 15 minutes, the time a job function can run by default.
 - Do not put job names into ZCQL. They are sent as JSON rows. Numbers go through `int()`, hashes through `hash()`.
 - Do not commit the `catalyst-config.json` files.
 
