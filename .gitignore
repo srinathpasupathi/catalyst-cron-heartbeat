@@ -1,0 +1,9 @@
+node_modules/
+.catalystrc
+.build/
+*.log
+.env
+REPO.json
+# Hold your key hashes and email addresses
+functions/heartbeat/catalyst-config.json
+functions/check_heartbeats/catalyst-config.json

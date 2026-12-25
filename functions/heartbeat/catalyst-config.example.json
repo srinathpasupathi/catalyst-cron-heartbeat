@@ -1,0 +1,12 @@
+{
+  "deployment": {
+    "name": "heartbeat",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "ADMIN_KEY_HASH": "replace-with-sha256-of-the-admin-key",
+      "STATUS_KEY_HASH": "replace-with-sha256-of-the-status-key"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

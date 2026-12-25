@@ -1,0 +1,12 @@
+{
+  "deployment": {
+    "name": "check_heartbeats",
+    "stack": "node24",
+    "type": "job",
+    "env_variables": {
+      "ALERT_FROM": "sender-verified-in-catalyst@example.com",
+      "ALERT_TO": "you@example.com"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

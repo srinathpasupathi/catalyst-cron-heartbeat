@@ -1,0 +1,12 @@
+{
+  "name": "heartbeat",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "main": "index.js",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@zcatalyst/auth": "1.0.1",
+    "@zcatalyst/datastore": "1.0.0"
+  }
+}
